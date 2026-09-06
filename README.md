@@ -1,87 +1,42 @@
-# Welcome to React Router!
+# 🤖 CV AI Analyzer
 
-A modern, production-ready template for building full-stack React applications using React Router.
+Applicazione web full-stack per l'analisi di CV/curriculum, costruita su **React Router 7** e **React 19** con **TypeScript**.
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+> ⚠️ **Progetto in sviluppo.** L'impalcatura e lo stack tecnologico sono pronti (parsing PDF, gestione dello stato, styling, Docker); le funzionalità di analisi vera e propria sono in costruzione.
 
-## Features
+## 🎯 Obiettivo
 
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
+Caricare un CV in formato PDF ed estrarne/analizzarne i contenuti direttamente nel browser.
 
-## Getting Started
+## 🛠️ Stack
 
-### Installation
+- **React Router 7** — routing e rendering server-side (SSR)
+- **React 19** + **TypeScript**
+- **pdfjs-dist** — lettura e parsing dei file PDF
+- **Zustand** — gestione dello stato
+- **Tailwind CSS** (con `tailwind-merge` e `clsx`)
+- **Docker** — `Dockerfile` incluso per il deploy
 
-Install the dependencies:
+## 🚀 Avvio locale
 
 ```bash
 npm install
-```
-
-### Development
-
-Start the development server with HMR:
-
-```bash
 npm run dev
 ```
 
-Your application will be available at `http://localhost:5173`.
-
-## Building for Production
-
-Create a production build:
+## 📦 Build & deploy
 
 ```bash
 npm run build
 ```
 
-## Deployment
+È incluso un `Dockerfile` per costruire l'immagine di produzione.
 
-### Docker Deployment
-
-To build and run using Docker:
-
-```bash
-docker build -t my-app .
-
-# Run the container
-docker run -p 3000:3000 my-app
-```
-
-The containerized application can be deployed to any platform that supports Docker, including:
-
-- AWS ECS
-- Google Cloud Run
-- Azure Container Apps
-- Digital Ocean App Platform
-- Fly.io
-- Railway
-
-### DIY Deployment
-
-If you're familiar with deploying Node applications, the built-in app server is production-ready.
-
-Make sure to deploy the output of `npm run build`
+## 📂 Struttura
 
 ```
-├── package.json
-├── package-lock.json (or pnpm-lock.yaml, or bun.lockb)
-├── build/
-│   ├── client/    # Static assets
-│   └── server/    # Server-side code
+app/
+  root.tsx      layout radice
+  routes.ts     definizione delle rotte
+  routes/       pagine dell'app
 ```
-
-## Styling
-
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
-
----
-
-Built with ❤️ using React Router.
